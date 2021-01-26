@@ -1,10 +1,19 @@
 # Nucleus documentation
 
-## Markdown ⬇️
+## Guides
+
+Here are a few helpful guides to creating content for the Nucleus documentation.
+### Markdown ⬇️
 
 Follow our guidance on the style of Markdown we use within our documentation. 
 
 * [Markdown guide](https://github.com/centrica-engineering/nucleus-docs/wiki/guide-markdown)
+
+### Screenshots 📷
+
+Within our documentation we have a number of screenshots. Here's a technique that will help to produce them.
+
+* [Screenshot guide](https://github.com/centrica-engineering/nucleus-docs/wiki/guide-screenshot)
 
 ## Templates 📐
 
